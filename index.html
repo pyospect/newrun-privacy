@@ -5,6 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Newrun - 개인정보처리방침</title>
     <style>
+        :root {
+            --text-strong: #1d1d1f;
+            --accent: #007AFF;
+            --surface-muted: #f5f5f7;
+        }
+
         * {
             margin: 0;
             padding: 0;
@@ -18,7 +24,7 @@
             max-width: 800px;
             margin: 0 auto;
             padding: 20px;
-            background: #f5f5f7;
+            background: var(--surface-muted);
         }
         
         .container {
@@ -29,14 +35,14 @@
         }
         
         h1 {
-            color: #1d1d1f;
+            color: var(--text-strong);
             font-size: 2.5em;
             margin-bottom: 10px;
             font-weight: 700;
         }
         
         h2 {
-            color: #1d1d1f;
+            color: var(--text-strong);
             font-size: 1.8em;
             margin-top: 30px;
             margin-bottom: 15px;
@@ -44,7 +50,7 @@
         }
         
         h3 {
-            color: #1d1d1f;
+            color: var(--text-strong);
             font-size: 1.3em;
             margin-top: 20px;
             margin-bottom: 10px;
@@ -53,7 +59,7 @@
         
         p, li {
             margin-bottom: 12px;
-            color: #1d1d1f;
+            color: var(--text-strong);
         }
         
         ul {
@@ -62,14 +68,14 @@
         }
         
         .app-name {
-            color: #007AFF;
+            color: var(--accent);
             font-weight: 600;
         }
         
         .highlight {
             background: #f0f7ff;
             padding: 20px;
-            border-left: 4px solid #007AFF;
+            border-left: 4px solid var(--accent);
             border-radius: 8px;
             margin: 20px 0;
         }
@@ -83,14 +89,14 @@
         }
         
         .contact {
-            background: #f5f5f7;
+            background: var(--surface-muted);
             padding: 20px;
             border-radius: 8px;
             margin: 20px 0;
         }
         
         a {
-            color: #007AFF;
+            color: var(--accent);
             text-decoration: none;
         }
         
